@@ -1,0 +1,138 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "create": "Create",
+    "invite": "Invite",
+    "accept": "Accept",
+    "send": "Send",
+    "generate": "Generate",
+    "verify": "Verify",
+    "offline": "offline",
+    "live": "live"
+  },
+  "nav": {
+    "home": "Home",
+    "relationships": "Relationships",
+    "hiddenGroups": "Hidden Groups",
+    "proofs": "Proofs",
+    "profile": "Profile"
+  },
+  "brand": {
+    "name": "GhostLink",
+    "tagline": "Invisible Graph",
+    "subtitle": "Private Relationship Protocol"
+  },
+  "home": {
+    "loadingGraph": "Loading invisible graph...",
+    "startServer": "Start the API server with `bun run dev:server`.",
+    "title": "Programmable private relationship graphs.",
+    "subtitle": "Create invisible Sui relationship objects, grant capabilities, form hidden circles, and prove membership without exposing the full social graph.",
+    "metrics": {
+      "relations": "Relations",
+      "groups": "Groups",
+      "proofs": "Proofs"
+    },
+    "protocolState": {
+      "title": "Protocol State",
+      "detail": "Sui-native relationship primitive demo.",
+      "activeEdges": "Active private edges",
+      "capabilities": "Relationship capabilities",
+      "selectiveProofs": "Selective proofs"
+    },
+    "hiddenGroups": {
+      "title": "Hidden Groups",
+      "detail": "Invisible communities with hashed names."
+    },
+    "activityFeed": {
+      "title": "Activity Feed",
+      "detail": "Realtime protocol events."
+    },
+    "capabilitySurface": {
+      "title": "Capability Surface",
+      "detail": "Capabilities are local proof and access handles, not public badges."
+    }
+  },
+  "relationships": {
+    "graphTitle": "Relationship Graph",
+    "graphDetail": "Private connections are visible only through held capabilities.",
+    "invitationsTitle": "Invitations & Edges",
+    "capabilitiesTitle": "Capabilities",
+    "createTitle": "Create Relationship",
+    "createDetail": "Invite a wallet into a private capability edge.",
+    "targetPlaceholder": "0x target address",
+    "sendInvite": "Send invite",
+    "card": {
+      "relationship": "relationship",
+      "trust": "trust",
+      "pendingObject": "pending object",
+      "acceptInvitation": "Accept invitation"
+    },
+    "types": {
+      "trusted": "Trusted",
+      "friend": "Friend",
+      "guild": "Guild",
+      "research": "Research",
+      "anonymous": "Anonymous",
+      "verified": "Verified"
+    }
+  },
+  "groups": {
+    "hiddenCircles": "Hidden Circles",
+    "privateMembership": {
+      "title": "Private Membership",
+      "detail": "The UI can show local authorized state while public observers see only hashes.",
+      "noGroupSelected": "No group selected"
+    },
+    "accessPolicy": {
+      "title": "Access policy",
+      "entry": "Entry requires a `group_entry` capability or an owner-signed invitation.",
+      "names": "Names and metadata are stored as hashes; full context remains offchain.",
+      "proofs": "Proofs reveal only the statement needed to unlock access."
+    },
+    "access": {
+      "title": "Hidden Group Access",
+      "detail": "Create invisible circles and grant private entry."
+    }
+  },
+  "proofs": {
+    "selectiveDisclosure": {
+      "title": "Selective Disclosure Proofs",
+      "detail": "ZK membership proofs hide the wallet, group members, and graph structure."
+    },
+    "generate": {
+      "title": "Generate Proof",
+      "detail": "Issue a private membership proof with selective disclosure.",
+      "zkGroupMember": "ZK group member",
+      "generateButton": "Generate membership proof",
+      "createGroupFirst": "Create a hidden group before generating a proof.",
+      "expires": "expires"
+    },
+    "verify": {
+      "title": "Verify Proof",
+      "detail": "Check proof validity, nullifier, and attestation.",
+      "noProof": "No proof to verify. Generate one first.",
+      "verifyButton": "Verify proof",
+      "valid": "Valid proof",
+      "invalid": "Invalid proof"
+    },
+    "root": "root",
+    "nullifier": "nullifier"
+  },
+  "profile": {
+    "demoWallet": {
+      "title": "Demo Wallet",
+      "detail": "Local profile for capability ownership."
+    },
+    "heldCapabilities": "held capabilities",
+    "visibleCircles": "visible circles",
+    "ownedCapabilities": "Owned Capability Handles"
+  },
+  "topNav": {
+    "sse": "SSE",
+    "notifications": "Notifications"
+  },
+  "sidebar": {
+    "thesis": "Sui-native thesis",
+    "thesisDetail": "Relationships are first-class objects. Capabilities unlock trust without exposing the whole graph."
+  }
+}

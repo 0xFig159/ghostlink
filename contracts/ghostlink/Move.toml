@@ -1,0 +1,5 @@
+[package]
+name = "ghostlink"
+edition = "2024"
+
+[dependencies]

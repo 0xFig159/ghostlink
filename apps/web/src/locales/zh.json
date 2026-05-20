@@ -1,0 +1,138 @@
+{
+  "common": {
+    "loading": "加载中...",
+    "create": "创建",
+    "invite": "邀请",
+    "accept": "接受",
+    "send": "发送",
+    "generate": "生成",
+    "verify": "验证",
+    "offline": "离线",
+    "live": "在线"
+  },
+  "nav": {
+    "home": "首页",
+    "relationships": "关系",
+    "hiddenGroups": "隐藏群组",
+    "proofs": "证明",
+    "profile": "个人"
+  },
+  "brand": {
+    "name": "GhostLink",
+    "tagline": "隐形图谱",
+    "subtitle": "私密关系协议"
+  },
+  "home": {
+    "loadingGraph": "加载隐形图谱...",
+    "startServer": "请使用 `bun run dev:server` 启动 API 服务器。",
+    "title": "可编程的私密关系图谱",
+    "subtitle": "创建隐形的 Sui 关系对象，授予能力，组建隐藏圈子，并在不暴露完整社交图谱的情况下证明成员身份。",
+    "metrics": {
+      "relations": "关系",
+      "groups": "群组",
+      "proofs": "证明"
+    },
+    "protocolState": {
+      "title": "协议状态",
+      "detail": "Sui 原生关系原语演示。",
+      "activeEdges": "活跃私密边",
+      "capabilities": "关系能力",
+      "selectiveProofs": "选择性证明"
+    },
+    "hiddenGroups": {
+      "title": "隐藏群组",
+      "detail": "具有哈希名称的隐形社区。"
+    },
+    "activityFeed": {
+      "title": "活动动态",
+      "detail": "实时协议事件。"
+    },
+    "capabilitySurface": {
+      "title": "能力表面",
+      "detail": "能力是本地证明和访问句柄，而非公开徽章。"
+    }
+  },
+  "relationships": {
+    "graphTitle": "关系图谱",
+    "graphDetail": "私密连接仅通过持有的能力可见。",
+    "invitationsTitle": "邀请与边",
+    "capabilitiesTitle": "能力",
+    "createTitle": "创建关系",
+    "createDetail": "邀请钱包进入私密能力边。",
+    "targetPlaceholder": "0x 目标地址",
+    "sendInvite": "发送邀请",
+    "card": {
+      "relationship": "关系",
+      "trust": "信任",
+      "pendingObject": "待定对象",
+      "acceptInvitation": "接受邀请"
+    },
+    "types": {
+      "trusted": "可信",
+      "friend": "朋友",
+      "guild": "公会",
+      "research": "研究",
+      "anonymous": "匿名",
+      "verified": "已验证"
+    }
+  },
+  "groups": {
+    "hiddenCircles": "隐藏圈子",
+    "privateMembership": {
+      "title": "私密成员",
+      "detail": "UI 可以显示本地授权状态，而公开观察者只能看到哈希。",
+      "noGroupSelected": "未选择群组"
+    },
+    "accessPolicy": {
+      "title": "访问策略",
+      "entry": "进入需要 `group_entry` 能力或所有者签名的邀请。",
+      "names": "名称和元数据存储为哈希；完整上下文保留在链下。",
+      "proofs": "证明仅揭示解锁访问所需的声明。"
+    },
+    "access": {
+      "title": "隐藏群组访问",
+      "detail": "创建隐形圈子并授予私密进入权限。"
+    }
+  },
+  "proofs": {
+    "selectiveDisclosure": {
+      "title": "选择性披露证明",
+      "detail": "ZK 成员证明隐藏钱包、群组成员和图谱结构。"
+    },
+    "generate": {
+      "title": "生成证明",
+      "detail": "发行具有选择性披露的私密成员证明。",
+      "zkGroupMember": "ZK 群组成员",
+      "generateButton": "生成成员证明",
+      "createGroupFirst": "在生成证明之前创建一个隐藏群组。",
+      "expires": "到期"
+    },
+    "verify": {
+      "title": "验证证明",
+      "detail": "检查证明有效性、nullifier 和认证。",
+      "noProof": "没有可验证的证明。请先生成一个。",
+      "verifyButton": "验证证明",
+      "valid": "有效证明",
+      "invalid": "无效证明"
+    },
+    "root": "根",
+    "nullifier": "nullifier"
+  },
+  "profile": {
+    "demoWallet": {
+      "title": "演示钱包",
+      "detail": "能力所有权的本地配置。"
+    },
+    "heldCapabilities": "持有能力",
+    "visibleCircles": "可见圈子",
+    "ownedCapabilities": "拥有的能力句柄"
+  },
+  "topNav": {
+    "sse": "SSE",
+    "notifications": "通知"
+  },
+  "sidebar": {
+    "thesis": "Sui 原生论点",
+    "thesisDetail": "关系是一等公民。能力解锁信任而不暴露整个图谱。"
+  }
+}

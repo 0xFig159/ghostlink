@@ -1,0 +1,24 @@
+{
+  "name": "ghostlink",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --filter '*' dev",
+    "dev:web": "bun run --cwd apps/web dev",
+    "dev:server": "bun run --cwd apps/server dev",
+    "build": "bun run build:shared && bun run build:web && bun run build:server",
+    "build:web": "bun run --cwd apps/web build",
+    "build:server": "bun run --cwd apps/server build",
+    "build:shared": "bun run --cwd packages/shared build",
+    "typecheck": "bun run build:shared && bun run --filter '@ghostlink/server' typecheck && bun run --filter '@ghostlink/web' typecheck",
+    "seed": "bun run --cwd apps/server seed"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
