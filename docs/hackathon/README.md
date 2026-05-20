@@ -12,6 +12,7 @@ GhostLink is protocol infrastructure for private onchain relationship graphs. It
 
 ## Material Pack
 
+- Project logo: `apps/web/public/brand/ghostlink-logo.png`
 - `submission.md` - copy-ready submission content, pitch, technical summary, testnet object evidence, and links section.
 - `pitch.md` - 30-second pitch, 90-second pitch, 3-minute demo narration, and tagline options.
 - `demo-script.md` - local setup, environment values, and scene-by-scene live demo flow.
